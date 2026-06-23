@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: products-api
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        sync: false   # set manually in Render dashboard
+      - key: PORT
+        value: 3000
