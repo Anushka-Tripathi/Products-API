@@ -2,8 +2,8 @@
 
 A fast, correct paginated products backend for ~200,000 products.
 
-**Live URL:** `https://<your-render-app>.onrender.com`  
-**Repo:** `https://github.com/<you>/products-api`
+**Live URL:** `https://products-api-3f5v.onrender.com/api/products`  
+**Repo:** `https://github.com/Anushka-Tripathi/Products-API`
 
 ---
 
